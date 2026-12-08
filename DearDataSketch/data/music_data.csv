@@ -27,7 +27,7 @@ timestamp,artist,track,album,genre,activity
 2026-10-20 19:59,BoyWithUke,Blurry Nights,Fever Dreams,Indie Pop,Gaming
 2026-10-20 19:56,BoyWithUke,Heart Of Ice,Serotonin Dreams,Indie Pop,Gaming
 2026-10-20 19:53,Joji,Afterthought,Nectar,R&B / Alt-Pop,Gaming
-2026-10-20 19:47,"Tame Impala","New Person, Same Old Mistakes",Currents,Psychedelic Rock / Pop,Gaming
+2026-10-20 19:47,Tame Impala,"New Person, Same Old Mistakes",Currents,Psychedelic Rock / Pop,Gaming
 2026-10-20 19:44,BoyWithUke,She Said No,Serotonin Dreams,Indie Pop,Gaming
 2026-10-20 19:42,Dylan Espeseth,Dismal,Dismal,Indie / Bedroom Pop,Gaming
 2026-10-20 19:39,Blackway,What's Up Danger (with Black Caviar),Spider-Man: Into the Spider-Verse (Soundtrack From & Inspired by the Motion Picture),Hip-Hop / Trap,Gaming
@@ -154,6 +154,24 @@ timestamp,artist,track,album,genre,activity
 2026-10-20 07:16,Post Malone,Sunflower,Spider-Man: Into the Spider-Verse,Hip-Hop / Pop,Commuting to uni/work
 2026-10-20 07:12,Baby Keem,vent,The Melodic Blue,Hip-Hop / Rap,Commuting to uni/work
 2026-10-20 07:08,Playboi Carti,Shoota,Die Lit,Hip-Hop / Trap,Commuting to uni/work
+2026-10-20 06:42,Joji,SLOW DANCING IN THE DARK,BALLADS 1,R&B / Alt-Pop,Asleep
+2026-10-20 06:38,Frank Ocean,White Ferrari,Blonde,R&B / Soul,Asleep
+2026-10-20 06:33,Tame Impala,Yes I'm Changing,Currents,Psychedelic Rock / Pop,Asleep
+2026-10-20 06:28,Mac DeMarco,Chamber of Reflection,Salad Days,Indie Rock,Asleep
+2026-10-20 06:23,Joji,Glimpse of Us,SMITHEREENS,R&B / Alt-Pop,Asleep
+2026-10-20 06:18,Clairo,Bags,Immunity,Indie Pop,Asleep
+2026-10-20 06:13,BoyWithUke,Understand,Serotonin Dreams,Indie Pop,Asleep
+2026-10-20 06:08,Men I Trust,Show Me How,Oncle Jazz,Indie Pop,Asleep
+2026-10-20 05:58,Joji,Like You Do,Nectar,R&B / Alt-Pop,Asleep
+2026-10-20 05:52,Daniel Caesar,Get You (feat. Kali Uchis),Freudian,R&B / Soul,Asleep
+2026-10-20 05:46,Steve Lacy,N Side,Apollo XXI,Indie R&B / Funk,Asleep
+2026-10-20 05:40,chandol,while i'm gone,While I'm Gone,Lofi / Hip-Hop,Asleep
+2026-10-20 05:34,Rex Orange County,Pluto Projector,Pony,Indie Pop,Asleep
+2026-10-20 05:28,Frank Ocean,Godspeed,Blonde,R&B / Soul,Asleep
+2026-10-20 05:22,Tame Impala,Eventually,Currents,Psychedelic Rock / Pop,Asleep
+2026-10-20 05:16,Joji,Worldstar Money (Interlude),In Tongues,R&B / Alt-Pop,Asleep
+2026-10-20 05:10,Beabadoobee,Glue Song,Glue Song,Indie Pop,Asleep
+2026-10-20 05:04,Cuco,Hydrocodone,Songs4u,Indie Pop / R&B,Asleep
 2026-10-19 21:35,The Kid LAROI,NIGHTS LIKE THIS,THE FIRST TIME,Pop Rap / Emo Rap,Gaming
 2026-10-19 21:32,Don Toliver,No Pole,Love Sick (Deluxe),Hip-Hop / Trap,Gaming
 2026-10-19 21:26,Kendrick Lamar,euphoria,euphoria,Hip-Hop / Rap,Gaming
@@ -164,8 +182,41 @@ timestamp,artist,track,album,genre,activity
 2026-10-19 21:11,Baby Keem,family ties (with Kendrick Lamar),The Melodic Blue,Hip-Hop / Rap,Gaming
 2026-10-19 21:08,pryme!,dangerous,from the heart.,Hip-Hop / Rap,Gaming
 2026-10-19 21:04,Bad Bunny,MONACO,nadie sabe lo que va a pasar mañana,Latin / Reggaeton,Gaming
+2026-10-19 20:58,The Kid LAROI,STAY (with Justin Bieber),F*CK LOVE 3+: OVER YOU,Pop Rap / Emo Rap,Gaming
+2026-10-19 20:54,Future,Type Shit,WE DON'T TRUST YOU,Hip-Hop / Trap,Gaming
+2026-10-19 20:50,The Weeknd,Save Your Tears,After Hours,R&B / Synthpop,Gaming
+2026-10-19 20:48,Tommy Richman,devil is a lie,Devil Is A Lie,R&B / Funk,Gaming
+2026-10-19 20:44,Playboi Carti,Sky,Whole Lotta Red,Hip-Hop / Trap,Gaming
+2026-10-19 20:40,Travis Scott,FE!N (feat. Playboi Carti),UTOPIA,Hip-Hop / Trap,Gaming
+2026-10-19 20:36,Metro Boomin,Superhero (Heroes & Villains),HEROES & VILLAINS,Hip-Hop / Trap,Gaming
+2026-10-19 20:32,Kanye West,Can't Tell Me Nothing,Graduation,Hip-Hop / Rap,Gaming
+2026-10-19 20:28,BoyWithUke,Toxic,Serotonin Dreams,Indie Pop,Gaming
+2026-10-19 20:24,Tame Impala,Breathe Deeper,The Slow Rush,Psychedelic Rock / Pop,Gaming
+2026-10-19 18:22,Kendrick Lamar,DNA.,DAMN.,Hip-Hop / Rap,Commuting to uni/work
+2026-10-19 18:18,Travis Scott,goosebumps,Birds in the Trap Sing McKnight,Hip-Hop / Trap,Commuting to uni/work
+2026-10-19 18:14,The Weeknd,Starboy,Starboy,R&B / Synthpop,Commuting to uni/work
+2026-10-19 18:10,Arctic Monkeys,R U Mine?,AM,Indie Rock,Commuting to uni/work
+2026-10-19 18:06,Don Toliver,After Party,Heaven Or Hell,Hip-Hop / Trap,Commuting to uni/work
+2026-10-19 17:56,Tame Impala,Loser,Loser,Psychedelic Rock / Pop,Uni/studying
+2026-10-19 17:53,BoyWithUke,IDGAF (with blackbear),IDGAF,Indie Pop,Uni/studying
+2026-10-19 17:51,c0nv0,distract,Distract,Lofi / Instrumental,Uni/studying
+2026-10-19 17:49,BoyWithUke,idtwcbf (friends),Antisocial,Indie Pop,Uni/studying
+2026-10-19 15:06,Joji,DYKILY,Piss In The Wind,R&B / Alt-Pop,Uni/studying
+2026-10-19 14:47,Joji,Feeling Like the End,SMITHEREENS,R&B / Alt-Pop,Uni/studying
+2026-10-19 14:40,Tame Impala,Borderline,The Slow Rush,Psychedelic Rock / Pop,Uni/studying
+2026-10-19 14:35,Charlie Puth,We Don't Talk Anymore,Nine Track Mind,Pop,Uni/studying
+2026-10-19 14:30,Joji,SLOW DANCING IN THE DARK,BALLADS 1,R&B / Alt-Pop,Uni/studying
+2026-10-19 14:25,Mac DeMarco,My Kind of Woman,2,Indie Rock,Uni/studying
+2026-10-19 14:20,Steve Lacy,Static,Gemini Rights,Indie R&B / Funk,Uni/studying
+2026-10-19 14:15,Frank Ocean,Thinkin Bout You,channel ORANGE,R&B / Soul,Uni/studying
+2026-10-19 14:10,Tame Impala,Let It Happen,Currents,Psychedelic Rock / Pop,Uni/studying
 2026-10-19 09:50,Green Day,American Idiot,American Idiot,Punk Rock,Commuting to uni/work
 2026-10-19 09:45,Citizen,The Summer,Youth,Alt-Rock / Emo,Commuting to uni/work
+2026-10-19 09:40,Duran Duran,Hungry Like the Wolf,Rio,New Wave / Synthpop,Commuting to uni/work
+2026-10-19 09:36,Muse,Starlight,Black Holes and Revelations,Alt-Rock,Commuting to uni/work
+2026-10-19 09:32,Kanye West,Stronger,Graduation,Hip-Hop / Rap,Commuting to uni/work
+2026-10-19 09:28,Post Malone,Wow.,Hollywood's Bleeding,Hip-Hop / Pop,Commuting to uni/work
+2026-10-19 09:24,Bad Bunny,Tití Me Preguntó,Un Verano Sin Ti,Latin / Reggaeton,Commuting to uni/work
 2026-10-19 07:57,Mark Ronson,Uptown Funk (feat. Bruno Mars),Uptown Special,Funk / Pop,Commuting to uni/work
 2026-10-19 07:52,Kanye West,Hell of a Life,My Beautiful Dark Twisted Fantasy,Hip-Hop / Rap,Commuting to uni/work
 2026-10-19 07:46,Tame Impala,My Old Ways,Deadbeat,Psychedelic Rock / Pop,Commuting to uni/work
@@ -174,3 +225,32 @@ timestamp,artist,track,album,genre,activity
 2026-10-19 06:56,BoyWithUke,Shy,Fever Dreams,Indie Pop,Asleep
 2026-10-19 06:48,Tame Impala,Let It Happen,Currents,Psychedelic Rock / Pop,Asleep
 2026-10-19 06:48,BoyWithUke,Nosedive,Antisocial,Indie Pop,Asleep
+2026-10-19 06:44,Joji,Will He,In Tongues,R&B / Alt-Pop,Asleep
+2026-10-19 06:39,Mac DeMarco,Watching Him Fade Away,This Old Dog,Indie Rock,Asleep
+2026-10-19 06:34,Frank Ocean,Moon River,Moon River,R&B / Soul,Asleep
+2026-10-19 06:29,BoyWithUke,Loafers,Fever Dreams,Indie Pop,Asleep
+2026-10-19 06:24,Tame Impala,Posthumous Forgiveness,The Slow Rush,Psychedelic Rock / Pop,Asleep
+2026-10-19 06:18,Joji,Sanctuary,Nectar,R&B / Alt-Pop,Asleep
+2026-10-19 06:12,Omar Apollo,Evergreen,Ivory,R&B / Indie Pop,Asleep
+2026-10-19 06:06,TV Girl,Not Allowed,Who Really Cares,Indie Pop,Asleep
+2026-10-19 05:59,Joji,Die For You,SMITHEREENS,R&B / Alt-Pop,Asleep
+2026-10-19 05:53,Girl in Red,midnight love,if i could make it go quiet,Indie Pop,Asleep
+2026-10-19 05:47,Kanye West,Street Lights,808s & Heartbreak,Hip-Hop / Synthpop,Asleep
+2026-10-19 05:41,Kali Uchis,Melting,Por Vida,R&B / Soul,Asleep
+2026-10-19 05:35,Joji,Afterthought,Nectar,R&B / Alt-Pop,Asleep
+2026-10-19 05:29,Coldplay,Sparks,Parachutes,Alt-Rock,Asleep
+2026-10-19 05:23,Hotel Ugly,Shut up My Moms Calling,Shut up My Moms Calling,Indie Pop / R&B,Asleep
+2026-10-19 05:17,Malcolm Todd,Roommates,Sweet Boy,Indie R&B / Pop,Asleep
+2026-10-19 05:11,BoyWithUke,Two Moons,Fever Dreams,Indie Pop,Asleep
+2026-10-19 05:05,Tame Impala,On Track,The Slow Rush,Psychedelic Rock / Pop,Asleep
+2026-10-18 21:15,Don Toliver,Bandit,HARDSTONE PSYCHO,Hip-Hop / Trap,Gaming
+2026-10-18 21:11,Kendrick Lamar,Not Like Us,Not Like Us,Hip-Hop / Rap,Gaming
+2026-10-18 21:07,Joji,YUKON (INTERLUDE),SMITHEREENS,R&B / Alt-Pop,Gaming
+2026-10-18 21:03,Muse,Uprising,The Resistance,Alt-Rock,Gaming
+2026-10-18 20:59,Duran Duran,Ordinary World,Duran Duran,New Wave / Pop,Gaming
+2026-10-18 18:15,Childish Gambino,3005,Because the Internet,Hip-Hop / Rap,Commuting to uni/work
+2026-10-18 18:11,Tame Impala,The Less I Know the Better,Currents,Psychedelic Rock / Pop,Commuting to uni/work
+2026-10-18 18:07,Baby Keem,ORANGE SODA,DIE FOR MY BITCH,Hip-Hop / Rap,Commuting to uni/work
+2026-10-18 08:45,Green Day,Boulevard of Broken Dreams,American Idiot,Punk Rock,Commuting to uni/work
+2026-10-18 08:40,Gorillaz,Clint Eastwood,Gorillaz,Alt-Rock / Hip-Hop,Commuting to uni/work
+2026-10-18 08:36,Tyler The Creator,WUSYANAME,CALL ME IF YOU GET LOST,Hip-Hop / R&B,Commuting to uni/work
