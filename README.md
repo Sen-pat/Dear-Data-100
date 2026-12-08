@@ -10,21 +10,25 @@ The listening data was tracked using Last.fm, which is connected directly to my 
 
 All the processed data is stored in `DearDataSketch/data/music_data.csv`. Each entry records the following information:
 
-* **timestamp**: The date and exact time the song was scrobbled via Last.fm.
-* **artist**: The musician, band, or creator of the track.
-* **track**: The title of the song.
-* **album**: The album or release the track belongs to.
-* **genre**: The general musical genre (e.g., Pop, Rock, R&B, Hip-Hop).
-* **activity**: The main activity taking place during listening (such as studying, gaming, commuting, or sleeping).
+- **timestamp**: The date and exact time the song was scrobbled via Last.fm.
+- **artist**: The musician, band, or creator of the track.
+- **track**: The title of the song.
+- **album**: The album or release the track belongs to.
+- **genre**: The general musical genre (e.g., Pop, Rock, R&B, Hip-Hop).
+- **activity**: The main activity taking place during listening (such as studying, gaming, commuting, or sleeping).
 
 ### Project Layout
 
 The repository is organized following the standard Processing sketchbook structure:
 
-* `README.md` provides documentation and general context for the project.
-* `DearDataSketch/` contains the source code for the sketch (`DearDataSketch.pde`).
-* `DearDataSketch/data/` holds the dataset (`music_data.csv`) so Processing can automatically load it using `loadTable()`.
+- `README.md` provides documentation and general context for the project.
+- `DearDataSketch/` contains the source code for the sketch (`DearDataSketch.pde`).
+- `DearDataSketch/data/` holds the dataset (`music_data.csv`) so Processing can automatically load it using `loadTable()`.
 
-### Current Progress
+### Visualization & Features
 
-The dataset has been built up incrementally across separate commits to keep a record of collection progress. The sketch is currently set up to load the data file, parse the columns, and test out simple ways to visually represent each song and activity on screen.
+The dataset has been expanded incrementally to **255 scrobbles** and is visualized using an object-oriented approach (`ScrobbleGlyph` class):
+
+- **Activity Grouping**: Tracks are organized into four panels (`Uni / Studying`, `Gaming`, `Commuting`, and `Asleep`) to show listening volume across daily routines.
+- **Multi-Dimensional Glyphs**: Each track is represented as an interactive node where color encodes the musical genre, an outer ring highlights late-night listening (8 PM – 6 AM), and a center dot distinguishes afternoon/evening sessions.
+- **Dynamic Statistics & Interaction**: The sketch automatically calculates and displays the most listened artist and song using `IntDict`, supports hover tooltips for individual track details, and allows filtering by time of day using number keys (`1`–`5`).
